@@ -1,63 +1,36 @@
-# AppSistemaVenta
-<<<<<<< HEAD
+# AppSistemaVenta — Sales System front end (Angular)
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.17.
+Angular front end for a point-of-sale system. It consumes the REST API in [SistemaVenta.API](https://github.com/NoemiCalizaya/SistemaVenta.API) (ASP.NET Core 8).
 
-## Development server
+> **Status: in progress.** The project setup and the data model interfaces are done. Screens are being built.
 
-To start a local development server, run:
+**Stack:** Angular 21 · TypeScript · Angular Material · Tailwind CSS 4 · Server-side rendering (Angular SSR + Express) · Chart.js · Vitest
 
-```bash
-ng serve
-```
+## What is ready
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+- Angular 21 project with SSR (`src/server.ts`, `app.config.server.ts`).
+- Angular Material theme (`src/material-theme.scss`) and Tailwind CSS through PostCSS.
+- TypeScript interfaces that mirror the API's DTOs, in `src/app/interfaces/`: `usuario`, `rol`, `menu`, `login`, `sesion`, `producto`, `categoria`, `venta`, `detalle-venta`, `reporte`, `response-api`.
+- Libraries for the planned features: Chart.js (dashboard charts), SheetJS `xlsx` (export reports to Excel), Moment (dates), SweetAlert2 (dialogs).
+- Angular CLI MCP server configured for AI-assisted development (`.vscode/mcp.json`).
 
-## Code scaffolding
+## Planned screens
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+Login · Dashboard · Users · Products · New sale · Sales history · Reports (Excel export)
 
-```bash
-ng generate component component-name
-```
+## Run locally
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
+Requirements: Node.js 20+ and npm.
 
 ```bash
-ng build
+npm install
+npm start          # dev server at http://localhost:4200
+npm test           # unit tests with Vitest
+npm run build      # production build (with SSR)
 ```
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Run [SistemaVenta.API](https://github.com/NoemiCalizaya/SistemaVenta.API) at the same time to work with real data.
 
-## Running unit tests
+## Author
 
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
-=======
-Sistema de Venta en Angular
->>>>>>> 48fe0cccf1ad6dd22e5785f25a27ab8ff8c03994
+Noemi Isabel Calizaya Uño — [GitHub](https://github.com/NoemiCalizaya) · [LinkedIn](https://www.linkedin.com/in/noemi-calizaya-642098406)
